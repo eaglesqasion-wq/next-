@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Money Making Machine - NEXTYOU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* تعريف اللون الأخضر النيون الرئيسي */
+        .neon-green {
+            --tw-bg-opacity: 1;
+            background-color: rgb(57 255 20 / var(--tw-bg-opacity)); /* #39FF14 */
+        }
+        .neon-text-glow {
+            text-shadow: 0 0 5px #39FF14, 0 0 10px #39FF14, 0 0 15px rgba(57, 255, 20, 0.5);
+        }
+        .neon-border {
+            border: 1px solid #39FF14;
+            box-shadow: 0 0 8px #39FF14;
+        }
+        /* خلفية الهيرو لتطبيق تصميم الغلاف الداكن */
+        .hero-bg {
+            background: linear-gradient(180deg, #000000 0%, #030a08 100%);
+        }
+    </style>
+</head>
+<body class="bg-black text-gray-100 font-sans">
+
+    <header class="sticky top-0 z-50 bg-black/80 backdrop-blur-sm shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-wider text-white neon-text-glow">NEXTYOU</a>
+            <div class="space-x-4 flex items-center">
+                <a href="#why" class="text-sm hover:text-neon-green transition duration-300">لماذا الكتاب؟</a>
+                <a href="#content" class="text-sm hover:text-neon-green transition duration-300">المحتويات</a>
+                <a href="#checkout" class="px-6 py-2 rounded-full neon-green text-black font-bold hover:bg-opacity-90 transition duration-300 shadow-xl">
+                    اطلب نسختك الآن!
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-bg pt-20 pb-32 text-center relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            
+            <h1 class="text-6xl md:text-7xl font-extrabold text-white mb-4 leading-tight neon-text-glow">
+                حوّل <span class="text-neon-green">حسابك على انستغرام</span> إلى آلة نقدية
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-10 max-w-4xl mx-auto">
+                اكتشف الخوارزمية السرية التي يستخدمها المؤثرون لجني آلاف الدولارات شهرياً من محتوى بسيط – مكتوبة لك في **The Money Making Machine**.
+            </p>
+            
+            <div class="relative w-full max-w-xs md:max-w-md mx-auto mb-16">
+                <div class="w-full h-96 bg-gray-800 rounded-lg shadow-2xl transform rotate-3 scale-105 neon-border">
+                    <img src="شسي.jpg" alt="غلاف كتاب The Money Making Machine" class="w-full h-full object-cover rounded-lg">
+                </div>
+                <div class="absolute inset-0 bg-neon-green opacity-20 blur-xl"></div>
+            </div>
+
+            <a href="#checkout" class="px-12 py-4 text-2xl rounded-lg neon-green text-black font-bold uppercase hover:shadow-2xl hover:scale-105 transition transform duration-500">
+                أحصل على الخطة الكاملة الآن!
+            </a>
+            <p class="mt-4 text-sm text-gray-500">العرض محدود بـ 24 ساعة فقط.</p>
+        </div>
+    </section>
+
+    <section id="why" class="py-20 bg-gray-950">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-white neon-text-glow">لماذا هذا الكتاب هو مفتاحك للحرية المالية؟</h2>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-gray-900 p-8 rounded-xl neon-border">
+                    <svg class="w-10 h-10 neon-green mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <h3 class="text-xl font-bold text-white mb-3">توقف عن إهدار الوقت</h3>
+                    <p class="text-gray-400">نقدم لك إستراتيجيات عمل مؤتمتة تمكنك من جني الأرباح حتى أثناء النوم.</p>
+                </div>
+                
+                <div class="bg-gray-900 p-8 rounded-xl neon-border">
+                    <svg class="w-10 h-10 neon-green mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <h3 class="text-xl font-bold text-white mb-3">سيطر على الخوارزمية</h3>
+                    <p class="text-gray-400">التعليمات الدقيقة لزيادة الوصول (Reach) والانتشار على انستغرام بشكل فوري.</p>
+                </div>
+                
+                <div class="bg-gray-900 p-8 rounded-xl neon-border">
+                    <svg class="w-10 h-10 neon-green mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <h3 class="text-xl font-bold text-white mb-3">جني المال الحقيقي</h3>
+                    <p class="text-gray-400">دليل تحويل المتابعين العاديين إلى زبائن يدفعون بشكل متكرر.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="content" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-white neon-text-glow">ماذا ستكتشف داخل آلة صنع المال؟</h2>
+            
+            <div class="space-y-8 max-w-3xl mx-auto">
+                <div class="p-5 bg-gray-900 rounded-lg shadow-xl border-r-4 border-neon-green flex items-center">
+                    <span class="text-3xl text-neon-green mr-4">01.</span>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white">النيش المربح في 5 دقائق</h3>
+                        <p class="text-gray-400">تقنية "المثلث الذهبي" لضمان اختيار المجال الذي يحقق أعلى عائد مالي.</p>
+                    </div>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-lg shadow-xl border-r-4 border-neon-green flex items-center">
+                    <span class="text-3xl text-neon-green mr-4">02.</span>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white">صياغة عناوين "لا تقاوم"</h3>
+                        <p class="text-gray-400">صيغ العناوين الجاهزة التي تجبر الجمهور على النقر والتفاعل مع محتواك.</p>
+                    </div>
+                </div>
+                <div class="p-5 bg-gray-900 rounded-lg shadow-xl border-r-4 border-neon-green flex items-center">
+                    <span class="text-3xl text-neon-green mr-4">03.</span>
+                    <div>
+                        <h3 class="text-xl font-semibold text-white">نظام المبيعات الأوتوماتيكي</h3>
+                        <p class="text-gray-400">كيف تنشئ قمع مبيعات يعمل 24/7 دون الحاجة لوجودك المستمر.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="checkout" class="py-20 bg-gray-950 text-center">
+        <div class="container mx-auto px-6 max-w-2xl">
+            
+            <h2 class="text-5xl font-extrabold text-white mb-4">احصل على نسختك الآن بسعر الإطلاق</h2>
+            <p class="text-gray-400 mb-8">فرصة العمر لامتلاك دليل تحويل انستغرام إلى دخل ثابت.</p>
+
+            <div class="p-8 bg-gray-900 rounded-2xl neon-border shadow-2xl">
+                <p class="text-2xl text-gray-500 line-through mb-2">السعر الأصلي: $99</p>
+                <p class="text-6xl font-black text-neon-green mb-6 neon-text-glow">
+                    $49
+                </p>
+                
+                <a href="#" class="w-full block px-8 py-4 text-2xl rounded-lg neon-green text-black font-bold uppercase hover:shadow-2xl hover:scale-105 transition transform duration-500 mb-6">
+                    نعم، أريد آلة صنع المال!
+                </a>
+
+                <p class="text-xl font-semibold text-white mb-4">خيارات الدفع المتاحة:</p>
+                
+                <div class="flex flex-wrap justify-center gap-4">
+                    <div class="px-4 py-2 bg-gray-800 rounded-md text-sm text-white neon-border">PayPal</div>
+                    <div class="px-4 py-2 bg-gray-800 rounded-md text-sm text-white neon-border">العملات الرقمية (Crypto)</div>
+                    <div class="px-4 py-2 bg-gray-800 rounded-md text-sm text-white neon-border">Visa / MasterCard</div>
+                    <div class="px-4 py-2 bg-gray-800 rounded-md text-sm text-white neon-border font-bold">شام كاش (Sham Cash)</div>
+                </div>
+                
+                <p class="mt-8 text-sm text-gray-500">
+                    <span class="text-neon-green font-bold">ضمان 30 يومًا لاسترداد الأموال:</span> ابدأ اليوم بدون أي مخاطر.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-8 border-t border-gray-800">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <p>&copy; 2025 NEXTYOU. جميع الحقوق محفوظة.</p>
+            <div class="mt-2 space-x-4">
+                <a href="#" class="hover:text-neon-green">سياسة الخصوصية</a>
+                <a href="#" class="hover:text-neon-green">شروط الاستخدام</a>
+            </div>
+            <p class="mt-4 text-xs">كتاب: C.Mohammad Mouselli</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+index.html
